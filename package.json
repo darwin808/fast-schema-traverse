@@ -1,0 +1,41 @@
+{
+  "name": "fast-schema-traverse",
+  "version": "1.0.0",
+  "description": "High-performance JSON Schema traversal library - 2x faster drop-in replacement for json-schema-traverse",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "mocha test/**/*.spec.js",
+    "bench": "node benchmark/index.js",
+    "bench:compare": "node benchmark/compare.js"
+  },
+  "keywords": [
+    "json-schema",
+    "traverse",
+    "iterate",
+    "fast",
+    "performance",
+    "optimization",
+    "json-schema-traverse"
+  ],
+  "engines": {
+    "node": ">=10"
+  },
+  "devDependencies": {
+    "mocha": "^10.0.0",
+    "benchmark": "^2.1.4",
+    "json-schema-traverse": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/fast-schema-traverse.git"
+  },
+  "author": "",
+  "license": "MIT"
+}
